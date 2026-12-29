@@ -1,0 +1,13 @@
+# Ignore everything by default
+*
+
+# Allow selected topic folders
+!ARRAY/
+!String/
+
+# Allow files inside selected folders
+!ARRAY/**
+!String/**
+
+# Ignore compiled Java files
+*.class

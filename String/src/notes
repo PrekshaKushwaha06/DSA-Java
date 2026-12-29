@@ -1,0 +1,74 @@
+1. string is a collection of chars
+2. in java,string is a class
+3. string class is stored in java,lang package
+     java
+     |-lang
+        |-String.class
+        |-System.class
+     |-util
+        |-Date.class
+
+java.lang package is default package in java. directly imported by compiler
+
+
+4. IMPORTANT: WAYS TO CREATE OBJ OF STRING CLASS
+    1- BY String Literal
+    2- by new keyword {String a = new string("hello")} it's like buying a plot in heap land. and son "a" is using that plot
+    ex: String a = new string("hello")
+    a==b false because here they refer to diff memory alloction
+
+
+note: memory allocation in heap, inside heap their is storage called string constant pool which stores literals
+
+5. METHODS OF STRING CLASS
+  in cmd run: javap java.lang.String
+
+
+p1: print ascii number of chars in a string all together
+p2: print a-z place number of chars in a string hint (ascii no- 64 or 90)
+p3: print ascii number of chars in a 2 word string including space in op. "hello world"
+p4: input "Hello"
+    output "Hoell"
+    concat
+    explaination: 1st and last char then 2nd char and 2nd last char and so on
+p5: input: str-> World Wide Web
+    output: int->
+    World=[W-D]-[O-L]-[R]=[23-4]+[15-12]+[18]
+    Wide=[23-9].....
+    Web=
+
+    step 1:  upper case
+    step 2:  pairing
+    step 3:  abc to place number
+    step 4:  concat all 3 nums without space ex "402326"
+    step 5:  str convert to int
+
+    note: no negative number consideration. ex D-W= -19 X
+
+ next class: hidden patterns in string
+
+
+
+ 3/11/26  max subarray sum problem (kadane method)
+ print the sub array with the maximum sum+
+
+ to print subarray
+ for (int i=0;i<arr.length;i++){
+    for (j=i;j<length;j++)
+        for (k=j,k<=j;k++)      // time complexity O(n^3)
+ }
+
+
+ kadane's algorithm
+  discard the sub array with negative sum and reset the sum=0 using if condition
+
+
+
+  union program
+  arr1= 1,2,3,4,5  index i
+  arr2=3,4,5,6,7   index j
+arr 3 index k
+ use merge sort or using set brut force solution
+
+
+ for(arr1[i]<arr[j])
